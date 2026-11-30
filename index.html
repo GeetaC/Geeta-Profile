@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Geeta Jivraj Choudhari — Techno-Functional Consultant &amp; Technical Lead</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eef4ff',
+              100: '#dce7ff',
+              200: '#c0d4ff',
+              500: '#2563eb',
+              600: '#1d4ed8',
+              700: '#1e3a8a',
+              900: '#0f172a',
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    .glass-nav {
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    @media print {
+      header, #mobileMenu, #toastContainer, #projectModal, #contactModal, .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+      section {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 antialiased">
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/85 dark:bg-slate-950/85 glass-nav">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="#overview" class="flex items-center gap-3 group">
+          <div class="w-9 h-9 rounded-lg bg-brand-700 dark:bg-brand-500 text-white font-bold text-sm flex items-center justify-center shadow-sm group-hover:bg-brand-600 transition-colors">
+            GC
+          </div>
+          <div class="hidden sm:block">
+            <span class="font-semibold text-sm tracking-tight text-slate-900 dark:text-white block leading-none">Geeta J. Choudhari</span>
+            <span class="text-xs text-slate-500 dark:text-slate-400">Technical Lead &amp; Consultant</span>
+          </div>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-1 text-sm font-medium">
+          <a href="#overview" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:text-white dark:hover:bg-slate-800/70 transition-colors">Overview</a>
+          <a href="#innovations" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:text-white dark:hover:bg-slate-800/70 transition-colors">Innovations</a>
+          <a href="#skills" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:text-white dark:hover:bg-slate-800/70 transition-colors">Skills</a>
+          <a href="#experience" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:text-white dark:hover:bg-slate-800/70 transition-colors">Experience</a>
+          <a href="#projects" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:text-white dark:hover:bg-slate-800/70 transition-colors">Projects</a>
+          <a href="#credentials" class="px-3 py-2 rounded-lg text-slate-600 hover:text-brand-700 hover:bg-slate-100 dark:text-slate-300 dark:hover:text-white dark:hover:bg-slate-800/70 transition-colors">Credentials</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <button id="themeToggleBtn" type="button" aria-label="Toggle color theme" class="p-2 rounded-lg border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+            <i data-lucide="moon" class="w-4 h-4 dark:hidden"></i>
+            <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
+          </button>
+          <button id="openContactModalNav" type="button" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-brand-700 hover:bg-brand-600 text-white text-sm font-medium shadow-sm transition-colors">
+            <i data-lucide="mail" class="w-4 h-4"></i>
+            <span>Connect</span>
+          </button>
+          <button id="mobileMenuBtn" type="button" aria-label="Toggle navigation menu" class="md:hidden p-2 rounded-lg border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 px-4 py-3 space-y-1">
+      <a href="#overview" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Overview</a>
+      <a href="#innovations" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Innovations &amp; Deliverables</a>
+      <a href="#skills" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Technical Skills</a>
+      <a href="#experience" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Employment History</a>
+      <a href="#projects" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Key Projects</a>
+      <a href="#credentials" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Education &amp; Certifications</a>
+      <button id="openContactModalMobile" type="button" class="w-full mt-2 flex items-center justify-center gap-2 px-3 py-2.5 rounded-lg bg-brand-700 text-white text-sm font-medium">
+        <i data-lucide="mail" class="w-4 h-4"></i>
+        <span>Send Inquiry</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-16">
+
+    <!-- Hero & Overview Section -->
+    <section id="overview" class="scroll-mt-24">
+      <div class="relative overflow-hidden rounded-2xl bg-gradient-to-br from-slate-900 via-brand-900 to-slate-900 text-white p-6 sm:p-10 shadow-xl border border-slate-800">
+        <div class="absolute inset-0 opacity-15 pointer-events-none" style="background-image: radial-gradient(circle at 20% 20%, #60a5fa 0%, transparent 45%), radial-gradient(circle at 85% 75%, #38bdf8 0%, transparent 40%);"></div>
+
+        <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+          <div class="space-y-5 max-w-3xl">
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-blue-500/20 text-blue-200 border border-blue-400/30">
+                <i data-lucide="award" class="w-3.5 h-3.5"></i>
+                20+ Years Experience
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-slate-800/80 text-slate-200 border border-slate-700">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-blue-400"></i>
+                Mumbai, India
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-slate-800/80 text-slate-200 border border-slate-700">
+                <i data-lucide="languages" class="w-3.5 h-3.5 text-blue-400"></i>
+                English, Hindi, Marathi
+              </span>
+            </div>
+
+            <div class="flex items-center gap-4 sm:gap-5">
+              <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center text-2xl sm:text-3xl font-bold tracking-tight text-white shadow-lg border border-white/20 shrink-0">
+                GC
+              </div>
+              <div>
+                <h1 class="text-2xl sm:text-4xl font-bold tracking-tight text-white">Geeta Jivraj Choudhari</h1>
+                <p class="text-base sm:text-lg text-blue-200 font-medium mt-1">Techno-Functional Consultant &amp; Technical Lead</p>
+              </div>
+            </div>
+
+            <p class="text-slate-200 text-sm sm:text-base leading-relaxed">
+              Dynamic Techno-Functional Leader with 20+ years of comprehensive experience across the Software Development Life Cycle (SDLC), Quality Assurance, Architecture, and Project Management for complex enterprise applications. Expert in driving Agile/Scrum practices, leading cross-functional engineering teams, and translating high-level business vision into robust technical solutions. Specialist in modernizing legacy architectures into Microservices, Micro Frontends (MFE), and Cloud-Agnostic ecosystems leveraging AI-assisted development tools and automated DevOps pipelines.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1 no-print">
+              <button id="copyEmailBtn" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-white text-slate-900 hover:bg-blue-50 text-sm font-semibold shadow-sm transition-colors">
+                <i data-lucide="copy" class="w-4 h-4 text-brand-700"></i>
+                <span>geetachoudhari@gmail.com</span>
+              </button>
+              <button id="copyPhoneBtn" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800/90 hover:bg-slate-700 text-white border border-slate-700 text-sm font-medium transition-colors">
+                <i data-lucide="phone" class="w-4 h-4 text-blue-400"></i>
+                <span>+91 9867897054</span>
+              </button>
+              <a href="#projects" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-medium transition-colors">
+                <i data-lucide="folder-kanban" class="w-4 h-4"></i>
+                <span>Explore Projects</span>
+              </a>
+              <button id="printProfileBtn" type="button" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-slate-800/60 hover:bg-slate-800 text-slate-200 border border-slate-700 text-sm font-medium transition-colors">
+                <i data-lucide="printer" class="w-4 h-4"></i>
+                <span>Print</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Quick Snapshot Metrics -->
+          <div class="grid grid-cols-2 gap-3 lg:w-72 shrink-0">
+            <div class="rounded-xl bg-white/10 border border-white/10 p-4">
+              <div class="text-2xl font-bold text-white">20+ Yrs</div>
+              <div class="text-xs text-blue-200 mt-0.5">Enterprise SDLC &amp; Architecture</div>
+            </div>
+            <div class="rounded-xl bg-white/10 border border-white/10 p-4">
+              <div class="text-2xl font-bold text-white">2006–Now</div>
+              <div class="text-xs text-blue-200 mt-0.5">6 Progressive Industry Roles</div>
+            </div>
+            <div class="rounded-xl bg-white/10 border border-white/10 p-4">
+              <div class="text-2xl font-bold text-white">8 Domains</div>
+              <div class="text-xs text-blue-200 mt-0.5">AI, Cloud, .NET, MFE &amp; QA</div>
+            </div>
+            <div class="rounded-xl bg-white/10 border border-white/10 p-4">
+              <div class="text-2xl font-bold text-white">PSM I</div>
+              <div class="text-xs text-blue-200 mt-0.5">ITIL &amp; .NET Certified</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Functional Expertise Strip -->
+      <div class="mt-8 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm">
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="text-sm font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">Functional Expertise</h2>
+          <span class="text-xs text-slate-400 dark:text-slate-500">8 Core Leadership Competencies</span>
+        </div>
+        <div id="functionalExpertiseGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3"></div>
+      </div>
+    </section>
+
+    <!-- Recent Technical Innovations & Key Result Areas -->
+    <section id="innovations" class="scroll-mt-24 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-brand-700 dark:text-blue-400">Architecture &amp; Modernization</span>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mt-1">Innovations &amp; Core Deliverables</h2>
+        </div>
+        <div class="inline-flex p-1 rounded-xl bg-slate-200/70 dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700 self-start sm:self-auto no-print">
+          <button id="tabInnovationsBtn" type="button" class="px-4 py-2 rounded-lg text-sm font-semibold bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-sm transition-all">
+            Technical Innovations (9)
+          </button>
+          <button id="tabDeliverablesBtn" type="button" class="px-4 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all">
+            Key Result Areas (4)
+          </button>
+        </div>
+      </div>
+
+      <div id="innovationsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      <div id="deliverablesGrid" class="hidden grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+    </section>
+
+    <!-- Technical Skill Set -->
+    <section id="skills" class="scroll-mt-24 space-y-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-brand-700 dark:text-blue-400">Capabilities Matrix</span>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mt-1">Technical Skill Set</h2>
+        </div>
+        <div class="relative w-full md:w-72 no-print">
+          <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+          <input id="skillSearchInput" type="text" placeholder="Filter skills (e.g., MCP, Kubernetes, C#)" class="w-full pl-10 pr-9 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-sm text-slate-900 dark:text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-500" />
+          <button id="clearSkillSearchBtn" type="button" aria-label="Clear skill search" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+
+      <div id="skillFilterTabs" class="flex flex-wrap gap-2 no-print"></div>
+
+      <div id="skillsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+      <div id="skillsEmptyState" class="hidden rounded-2xl border border-dashed border-slate-300 dark:border-slate-700 p-8 text-center">
+        <p class="text-sm text-slate-500 dark:text-slate-400">No matching technologies found. Try another keyword or reset the domain filter.</p>
+      </div>
+    </section>
+
+    <!-- Employment History -->
+    <section id="experience" class="scroll-mt-24 space-y-6">
+      <div>
+        <span class="text-xs font-semibold uppercase tracking-wider text-brand-700 dark:text-blue-400">Career Trajectory</span>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mt-1">Employment History</h2>
+        <p class="text-sm text-slate-600 dark:text-slate-400 mt-1">Select any role to view associated domain focus and enterprise engagements.</p>
+      </div>
+
+      <div id="experienceTimeline" class="space-y-4"></div>
+    </section>
+
+    <!-- Key Projects Executed -->
+    <section id="projects" class="scroll-mt-24 space-y-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-brand-700 dark:text-blue-400">Annexure</span>
+          <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mt-1">Key Projects Executed</h2>
+        </div>
+        <div id="projectFilterPills" class="flex flex-wrap gap-2 no-print"></div>
+      </div>
+
+      <div id="projectsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+    </section>
+
+    <!-- Education & Professional Certifications -->
+    <section id="credentials" class="scroll-mt-24 space-y-6">
+      <div>
+        <span class="text-xs font-semibold uppercase tracking-wider text-brand-700 dark:text-blue-400">Academic &amp; Industry</span>
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight mt-1">Education &amp; Certifications</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- Education -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm space-y-4">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-lg bg-blue-50 dark:bg-blue-950/60 text-brand-700 dark:text-blue-400 flex items-center justify-center">
+              <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-lg font-semibold">Education</h3>
+          </div>
+          <div id="educationList" class="space-y-4"></div>
+        </div>
+
+        <!-- Certifications -->
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm space-y-4">
+          <div class="flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-400 flex items-center justify-center">
+              <i data-lucide="badge-check" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-lg font-semibold">Professional Certifications</h3>
+          </div>
+          <div id="certificationsList" class="space-y-2.5"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950 mt-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
+      <div>
+        <span class="font-semibold text-slate-900 dark:text-slate-200">Geeta Jivraj Choudhari</span> · Mumbai, India · References available upon request
+      </div>
+      <div class="flex items-center gap-4 no-print">
+        <button id="footerCopyEmail" type="button" class="hover:text-brand-700 dark:hover:text-blue-400 transition-colors">geetachoudhari@gmail.com</button>
+        <span>·</span>
+        <button id="footerCopyPhone" type="button" class="hover:text-brand-700 dark:hover:text-blue-400 transition-colors">+91 9867897054</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div id="projectModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 max-w-2xl w-full max-h-[88vh] overflow-y-auto shadow-2xl p-6 sm:p-8 space-y-5">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span id="modalProjectOrg" class="text-xs font-semibold uppercase tracking-wider text-brand-700 dark:text-blue-400"></span>
+          <h3 id="modalProjectTitle" class="text-xl sm:text-2xl font-bold mt-1"></h3>
+          <p id="modalProjectMeta" class="text-sm text-slate-500 dark:text-slate-400 mt-1"></p>
+        </div>
+        <button id="closeProjectModalBtn" type="button" aria-label="Close project details" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div id="modalProjectDesc" class="text-sm sm:text-base text-slate-700 dark:text-slate-300 leading-relaxed bg-slate-50 dark:bg-slate-800/60 p-4 rounded-xl border border-slate-200/70 dark:border-slate-700/70"></div>
+
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">Environment &amp; Stack</h4>
+        <div id="modalProjectEnv" class="flex flex-wrap gap-1.5"></div>
+      </div>
+
+      <div>
+        <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">Key Contributions</h4>
+        <ul id="modalProjectBullets" class="space-y-2 text-sm text-slate-700 dark:text-slate-300 list-disc pl-5"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Modal -->
+  <div id="contactModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/70 backdrop-blur-sm">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 max-w-md w-full shadow-2xl p-6 space-y-5">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <h3 class="text-xl font-bold">Connect with Geeta</h3>
+          <p class="text-sm text-slate-500 dark:text-slate-400 mt-0.5">Mumbai, India · Available for consulting &amp; leadership roles</p>
+        </div>
+        <button id="closeContactModalBtn" type="button" aria-label="Close contact dialog" class="p-2 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="space-y-2.5 text-sm">
+        <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="mail" class="w-4 h-4 text-brand-700 dark:text-blue-400"></i>
+            <span>geetachoudhari@gmail.com</span>
+          </div>
+          <button id="modalCopyEmailBtn" type="button" class="text-xs font-semibold text-brand-700 dark:text-blue-400 hover:underline">Copy</button>
+        </div>
+        <div class="flex items-center justify-between p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+          <div class="flex items-center gap-2.5">
+            <i data-lucide="phone" class="w-4 h-4 text-brand-700 dark:text-blue-400"></i>
+            <span>+91 9867897054</span>
+          </div>
+          <button id="modalCopyPhoneBtn" type="button" class="text-xs font-semibold text-brand-700 dark:text-blue-400 hover:underline">Copy</button>
+        </div>
+      </div>
+
+      <form id="inquiryForm" class="space-y-3">
+        <div>
+          <label for="senderName" class="block text-xs font-medium text-slate-600 dark:text-slate-300 mb-1">Your Name</label>
+          <input id="senderName" type="text" required placeholder="e.g. Rajesh Sharma" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+        </div>
+        <div>
+          <label for="senderEmail" class="block text-xs font-medium text-slate-600 dark:text-slate-300 mb-1">Email Address</label>
+          <input id="senderEmail" type="email" required placeholder="you@company.com" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+        </div>
+        <div>
+          <label for="inquiryMessage" class="block text-xs font-medium text-slate-600 dark:text-slate-300 mb-1">Message</label>
+          <textarea id="inquiryMessage" rows="3" required placeholder="Brief note about the opportunity or consultation..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500"></textarea>
+        </div>
+        <button type="submit" class="w-full py-2.5 rounded-xl bg-brand-700 hover:bg-brand-600 text-white text-sm font-semibold shadow-sm transition-colors">
+          Compose Email Draft
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastContainer" class="fixed bottom-5 right-5 z-50 space-y-2 pointer-events-none"></div>
+
+  <script>
+    const PROFILE_DATA = {
+      functionalExpertise: [
+        { title: 'Project & Delivery Management', icon: 'kanban' },
+        { title: 'Process Re-engineering & Automation', icon: 'workflow' },
+        { title: 'Technical Leadership & Mentoring', icon: 'users' },
+        { title: 'Risk Assessment & Escalation Handling', icon: 'shield-alert' },
+        { title: 'Stakeholder & Client Relationship', icon: 'handshake' },
+        { title: 'Solution Architecture & System Modernization', icon: 'layers' },
+        { title: 'Product Lifecycle Management', icon: 'compass' },
+        { title: 'Agile/Scrum Adoption & Governance', icon: 'refresh-cw' }
+      ],
+      innovations: [
+        {
+          title: 'Engineering Leadership',
+          icon: 'users',
+          text: 'Led a team of 5 developers, providing technical direction, mentoring, and collaborating closely with leadership to ensure high-quality delivery and adherence to engineering best practices.'
+        },
+        {
+          title: 'AI-Driven Legacy Migration',
+          icon: 'sparkles',
+          text: 'Spearheaded AI-assisted legacy migration by combining Gemini and Perplexity for architectural research, alongside Claude and Codex CLI to create automated custom skills for repetitive migration tasks.'
+        },
+        {
+          title: 'Codebase Analysis & Graphing',
+          icon: 'git-fork',
+          text: 'Utilized Graphify and GitNexus to deeply analyze dependency structures and domain boundaries of legacy codebases prior to microservice extraction.'
+        },
+        {
+          title: 'MCP & System Integration',
+          icon: 'plug-zap',
+          text: 'Built and deployed MCP servers connecting AI agents directly to databases, DevExpress documentation sites, and Azure DevOps work items.'
+        },
+        {
+          title: 'MFE & Microservices Orchestration',
+          icon: 'blocks',
+          text: 'Engineered automated orchestration workflows for rapid code generation of Micro Frontends (MFE) and microservices specifically for forms.'
+        },
+        {
+          title: 'Azure DevOps CI/CD & Packages',
+          icon: 'package',
+          text: 'Authored CI pipelines in Azure DevOps to automatically package and publish custom NuGet packages to enterprise artifact feeds.'
+        },
+        {
+          title: 'gRPC Cloud Deployment',
+          icon: 'cloud-upload',
+          text: 'Designed continuous delivery (CD) pipelines to deploy scalable gRPC services across cloud environments.'
+        },
+        {
+          title: 'Cloud-Agnostic Architecture',
+          icon: 'globe',
+          text: 'Designed and implemented a cloud-agnostic architecture ensuring application portability across AWS, Azure, and GCP platforms.'
+        },
+        {
+          title: 'Observability & Quality',
+          icon: 'activity',
+          text: 'Implemented end-to-end observability using OpenTelemetry, Grafana, and Prometheus. Established Playwright test automation suite using xUnit and BDD Gherkin.'
+        }
+      ],
+      deliverables: [
+        {
+          title: 'Architecture Modernization',
+          icon: 'cpu',
+          text: 'Migrated legacy desktop applications to scalable microservices and micro frontends (MFE) using ASP.NET Core, EF Core, and gRPC services with Protocol Buffers.'
+        },
+        {
+          title: 'Cloud Infrastructure',
+          icon: 'cloud',
+          text: 'Integrated Azure Functions to handle file storage directly to Cloud Blob Storage; containerized applications using Docker and Kubernetes pods with custom networking and CDN setups.'
+        },
+        {
+          title: 'Project Lifecycle Management',
+          icon: 'calendar-check',
+          text: 'Spearheaded full project rollouts including scope definition, milestone scheduling, dependency tracking, risk mitigation, and budget adherence.'
+        },
+        {
+          title: 'Process Standardization',
+          icon: 'check-circle-2',
+          text: 'Established design guidelines, code review standards, and automated testing benchmarks for client delivery teams.'
+        }
+      ],
+      skills: [
+        {
+          id: 'ai',
+          domain: 'AI Tools & Modernization',
+          items: ['Gemini', 'Perplexity', 'Claude', 'Codex CLI', 'GitHub Copilot', 'Model Context Protocol (MCP) Servers', 'Graphify', 'GitNexus', 'AI Orchestration Workflows']
+        },
+        {
+          id: 'cloud',
+          domain: 'Cloud & DevOps',
+          items: ['AWS', 'Azure', 'GCP (Cloud-Agnostic Architecture)', 'Docker', 'Kubernetes (Pods & Networking)', 'Azure DevOps Artifacts & NuGet Feeds', 'CI/CD Pipelines', 'Azure Functions', 'Azure Blob Storage', 'CDN', 'Git']
+        },
+        {
+          id: 'qa',
+          domain: 'Observability & QA',
+          items: ['Open Telemetry', 'Grafana', 'Prometheus (Logs, Traces, Metrics)', 'Playwright Automation', 'xUnit', 'BDD (Gherkin)', 'NUnit', 'Bugzilla', 'JIRA']
+        },
+        {
+          id: 'arch',
+          domain: 'Architecture & Services',
+          items: ['Microservices Architecture', 'Micro Frontends (MFE)', 'gRPC Cloud Deployments', 'Protocol Buffers (Protobuf)', 'REST', 'SOA', 'Entity Framework Core', 'ASP.NET Core']
+        },
+        {
+          id: 'prog',
+          domain: 'Programming & Frameworks',
+          items: ['C#', 'VB.Net', 'Java', 'C', 'C++', 'ASP.Net', 'ADO.Net', 'WCF', 'LINQ', 'WPF', 'WWF', 'MVC', '.NET Framework 1.1-4.0', '.NET Core']
+        },
+        {
+          id: 'web',
+          domain: 'Front End & Web',
+          items: ['JavaScript', 'EXTJS', 'Janus', 'Telerik', 'DevExpress', 'HTML/CSS', 'XML', 'XSLT', 'AJAX', 'IIS', 'Apache']
+        },
+        {
+          id: 'db',
+          domain: 'Database & Reporting',
+          items: ['SQL Server (2000-2008)', 'Oracle (9i/10g/11g/12c)', 'MS-Access', 'Crystal Reports', 'RDLC', 'iReport / Jasper Reports']
+        },
+        {
+          id: 'meth',
+          domain: 'Methodologies',
+          items: ['Agile', 'SCRUM', 'Feature-Driven Development (FDD)', 'Test-Driven Development (TDD)', 'Extreme Programming']
+        }
+      ],
+      employment: [
+        {
+          id: 'emp-1',
+          org: 'Algorithms Software Pvt. Ltd.',
+          role: 'Senior Software Engineer AI Solution',
+          tenure: 'Sep 2020 - Present',
+          current: true,
+          focus: 'Leading AI-assisted legacy modernization, MCP server integrations, MFE/Microservices orchestration, cloud-agnostic Kubernetes deployments, and OpenTelemetry observability.'
+        },
+        {
+          id: 'emp-2',
+          org: 'EdgeVerve Systems Ltd. (An Infosys Company)',
+          role: 'Technology Lead / Senior Consultant',
+          tenure: 'Dec 2016 - Jul 2020',
+          current: false,
+          focus: 'BFSI domain leadership across Finacle Core Banking and Finacle E-Banking (FEBA) for Aditya Birla Payments Bank, Kotak Mahindra Bank, and Bank of Baroda.'
+        },
+        {
+          id: 'emp-3',
+          org: 'Infosys Ltd., India',
+          role: 'Technology Analyst',
+          tenure: 'Feb 2013 - Nov 2016',
+          current: false,
+          focus: 'Delivered nationwide e-Governance platform SEZ Online (team of 30) for MOCI & NSDL and core insurance modules for Tokio Marine Mexico.'
+        },
+        {
+          id: 'emp-4',
+          org: 'Miles Software Solutions Pvt. Ltd., India',
+          role: 'Sr. Software Developer',
+          tenure: 'Mar 2011 - Dec 2012',
+          current: false,
+          focus: 'Engineered enterprise wealth management (FA Workstation) and retail B2C asset trading portal (Client Portal).'
+        },
+        {
+          id: 'emp-5',
+          org: 'Algorithms Software Pvt. Ltd., India',
+          role: 'Software Engineer',
+          tenure: 'Feb 2008 - Dec 2010',
+          current: false,
+          focus: 'Built 3-tier distributed ERP modules for Xpedeon Infrastructure & ERP System serving UK construction enterprises.'
+        },
+        {
+          id: 'emp-6',
+          org: 'Pragati Software Pvt. Ltd., India',
+          role: 'Senior System Executive',
+          tenure: 'Jun 2006 - Feb 2008',
+          current: false,
+          focus: 'Developed internal Corporate Information System automating customer tracking, voucher processing, and executive reporting.'
+        }
+      ],
+      projects: [
+        {
+          id: 'bfsi',
+          category: 'BFSI & Banking',
+          title: 'Finacle Core Banking & E-Banking (FEBA) Implementations',
+          org: 'EdgeVerve Systems Ltd. (An Infosys Company)',
+          role: 'Technology Lead / Senior Consultant',
+          meta: 'Clients: Aditya Birla Payments Bank, Kotak Mahindra Bank, Bank of Baroda (BOB)',
+          description: 'End-to-end implementation, customization, data migration, and production support of Finacle Core Banking and Finacle E-Banking (FEBA) solutions across major Indian banking institutions.',
+          env: ['Finacle Core Banking', 'Finacle E-Banking (FEBA)', 'Lead Management', 'Alert Management', 'Data Migration'],
+          bullets: [
+            'Successfully delivered implementation and customization projects for Aditya Birla Payments Bank, ensuring alignment with business requirements and banking processes.',
+            'Led the implementation of Lead Management, Lead Extraction, Alert Management, and FEBA solutions for Kotak Mahindra Bank.',
+            'Executed data migration initiatives, including Lead Data Migration projects for Bank of Baroda (BOB), ensuring data integrity and seamless transition.',
+            'Collaborated with business stakeholders, project managers, and technical teams to deliver high-quality digital banking and customer engagement solutions.'
+          ]
+        },
+        {
+          id: 'sez',
+          category: 'e-Governance',
+          title: 'Ministry of Commerce & Industry — SEZ Online',
+          org: 'Infosys Ltd.',
+          role: 'Tech Analyst / Lead',
+          meta: 'Client: MOCI & NSDL Database Management Ltd. | Team Size: 30',
+          description: 'SEZ Online is a nationwide integrated e-Governance solution enabling automated administration of Special Economic Zones across India, facilitating online clearances of imports/exports by Development Commissioner offices.',
+          env: ['C#.NET', 'LINQ', 'ASP.NET', 'Visual Studio', 'ADO.NET', 'XML', 'CSS', 'Crystal Reports', 'AJAX', 'jQuery', 'Web Services', 'Remoting', 'SQL Server 2008', 'SSIS', 'MVC', 'Workflow'],
+          bullets: [
+            'Managed end-to-end requirement analysis, system design, staging deployment, UAT, and client-site support.',
+            'Conducted rigorous code reviews, unit testing, and technical briefing sessions for QA and business teams.',
+            'Streamlined compliance reporting and reduced processing time and operational costs across SEZ offices.'
+          ]
+        },
+        {
+          id: 'tmx',
+          category: 'Insurance & Wealth',
+          title: 'TMX (Kaizen Insurance Management System)',
+          org: 'Infosys Ltd.',
+          role: 'Technology Analyst',
+          meta: 'Client: Tokio Marine Mexico',
+          description: 'Core financial and insurance product servicing Tokio Marine Mexico, providing comprehensive policy and risk management facilities.',
+          env: ['C#.NET', 'Visual Studio', 'Entity Framework', 'XML', 'XSD', 'Web Services', 'Oracle 11g', 'LINQ'],
+          bullets: [
+            'Owned module design, database optimization, coding, deployment, and TFS version control.'
+          ]
+        },
+        {
+          id: 'faworkstation',
+          category: 'Insurance & Wealth',
+          title: 'FA Workstation (Wealth Management Solution)',
+          org: 'Miles Software Solutions Pvt. Ltd.',
+          role: 'Sr. Software Engineer',
+          meta: 'Portfolio Management & Family Office Asset Tracking',
+          description: 'Enterprise wealth management product engineered for portfolio management, security-based lending, and family office asset tracking (Equities, Bonds, Mutual Funds, Liquidity).',
+          env: ['C#.NET', 'Visual Studio', 'ADO.NET', 'Janus Controls', 'Crystal Reports', 'EXTJS', 'AJAX', 'Web Services', 'SQL Server 2008', 'SSIS'],
+          bullets: [
+            'Led software analysis, custom UI component integration (Janus/EXTJS), and database procedure optimizations.'
+          ]
+        },
+        {
+          id: 'clientportal',
+          category: 'Insurance & Wealth',
+          title: 'Client Portal (Asset Trading & Account Management)',
+          org: 'Miles Software Solutions Pvt. Ltd.',
+          role: 'Sr. Software Engineer',
+          meta: 'B2C Retail Finance & Trading Portal',
+          description: 'B2C finance portal enabling retail clients to securely view portfolio balances and execute buy/sell orders for mutual funds and equities online.',
+          env: ['C#.NET', 'ASP.NET', 'Ext-JS', 'Janus', 'AJAX', 'SQL Server', 'Crystal Reports'],
+          bullets: [
+            'Built responsive user interfaces, integrated transaction security layers, and unit tested trade workflows.'
+          ]
+        },
+        {
+          id: 'xpedeon',
+          category: 'ERP & Systems',
+          title: 'Xpedeon Infrastructure & ERP System',
+          org: 'Algorithms Software Pvt. Ltd.',
+          role: 'Software Engineer',
+          meta: 'Enterprise ERP Suite for UK Construction Businesses',
+          description: 'Enterprise ERP suite tailored for UK construction businesses covering Tendering, Planning, Contract Management, Plant & Machinery, Subcontract Billing, and Accounting.',
+          env: ['C#.NET', 'ADO.NET', 'DevExpress', 'SQL Server', 'Oracle 10g', 'Remoting', '3-Tier Distributed Architecture'],
+          bullets: [
+            'Developed UI, Business Logic, and Data Access Layers utilizing Enterprise Library logging and exception handling.',
+            'Optimized SQL stored procedures and handled WinCVS source control workflows.'
+          ]
+        },
+        {
+          id: 'cis',
+          category: 'ERP & Systems',
+          title: 'Corporate Information System',
+          org: 'Pragati Software Pvt. Ltd.',
+          role: 'Sr. System Executive',
+          meta: 'Internal Management & Workflow Portal',
+          description: 'Internal management portal automating daily workflows, customer tracking, voucher processing, and executive reporting.',
+          env: ['VB.NET', 'Visual Studio 2003', 'ADO.NET', 'NUnit', 'Oracle 9i', 'Crystal Reports', 'MVC Architecture'],
+          bullets: [
+            'Responsible for end-to-end analysis, coding, unit testing with NUnit, and enterprise logging integration.'
+          ]
+        }
+      ],
+      education: [
+        {
+          degree: 'Master of Computer Applications (MCA)',
+          institution: 'Bhausaheb Hiray Institute of Computer Application, Mumbai University',
+          year: '2006',
+          grade: 'First Class (71.0%)'
+        },
+        {
+          degree: 'Bachelor of Science (B.Sc. Physics)',
+          institution: 'Wilson College, Mumbai University',
+          year: '2003',
+          grade: 'First Class (71.2%)'
+        }
+      ],
+      certifications: [
+        'Professional Scrum Master (PSM I)',
+        'ITIL Foundation Certification',
+        'Infosys Certified .NET - SharePoint Professional (251a & 252a)',
+        '.NET Framework 4 Web Applications Certification',
+        'BCEP & HMM Certifications'
+      ]
+    };
+
+    const state = {
+      activeTab: 'innovations',
+      selectedSkillDomain: 'all',
+      skillSearchQuery: '',
+      selectedProjectCategory: 'All',
+      expandedEmpId: 'emp-1'
+    };
+
+    function showToast(message) {
+      const container = document.getElementById('toastContainer');
+      const toast = document.createElement('div');
+      toast.className = 'pointer-events-auto flex items-center gap-2.5 px-4 py-3 rounded-xl bg-slate-900 dark:bg-slate-800 text-white text-sm font-medium shadow-lg border border-slate-700 transition-opacity duration-300';
+      toast.innerHTML = '<i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 shrink-0"></i><span></span>';
+      toast.querySelector('span').textContent = message;
+      container.appendChild(toast);
+      if (window.lucide) window.lucide.createIcons();
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        setTimeout(() => toast.remove(), 300);
+      }, 2600);
+    }
+
+    function copyText(text, label) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast(label + ' copied: ' + text);
+        }).catch(() => fallbackCopy(text, label));
+      } else {
+        fallbackCopy(text, label);
+      }
+    }
+
+    function fallbackCopy(text, label) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(label + ' copied: ' + text);
+      } catch (e) {
+        showToast('Could not copy ' + label);
+      }
+      document.body.removeChild(ta);
+    }
+
+    function initTheme() {
+      let saved = null;
+      try { saved = localStorage.getItem('geeta_profile_theme'); } catch (e) {}
+      if (saved === 'dark') {
+        document.documentElement.classList.add('dark');
+      }
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      try { localStorage.setItem('geeta_profile_theme', isDark ? 'dark' : 'light'); } catch (e) {}
+    }
+
+    function renderFunctionalExpertise() {
+      const grid = document.getElementById('functionalExpertiseGrid');
+      grid.innerHTML = PROFILE_DATA.functionalExpertise.map(item => `
+        <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/60">
+          <div class="w-8 h-8 rounded-lg bg-blue-100/80 dark:bg-blue-950 text-brand-700 dark:text-blue-400 flex items-center justify-center shrink-0">
+            <i data-lucide="${item.icon}" class="w-4 h-4"></i>
+          </div>
+          <span class="text-sm font-medium text-slate-800 dark:text-slate-200 leading-snug">${item.title}</span>
+        </div>
+      `).join('');
+    }
+
+    function renderInnovationsAndDeliverables() {
+      const innGrid = document.getElementById('innovationsGrid');
+      const delGrid = document.getElementById('deliverablesGrid');
+      const tabInn = document.getElementById('tabInnovationsBtn');
+      const tabDel = document.getElementById('tabDeliverablesBtn');
+
+      innGrid.innerHTML = PROFILE_DATA.innovations.map(item => `
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm hover:border-brand-500/50 dark:hover:border-blue-500/50 transition-colors">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-9 h-9 rounded-xl bg-blue-50 dark:bg-blue-950/70 text-brand-700 dark:text-blue-400 flex items-center justify-center shrink-0">
+              <i data-lucide="${item.icon}" class="w-4 h-4"></i>
+            </div>
+            <h3 class="font-semibold text-base text-slate-900 dark:text-white">${item.title}</h3>
+          </div>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${item.text}</p>
+        </div>
+      `).join('');
+
+      delGrid.innerHTML = PROFILE_DATA.deliverables.map(item => `
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm">
+          <div class="flex items-center gap-3 mb-3">
+            <div class="w-10 h-10 rounded-xl bg-emerald-50 dark:bg-emerald-950/70 text-emerald-700 dark:text-emerald-400 flex items-center justify-center shrink-0">
+              <i data-lucide="${item.icon}" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-semibold text-lg text-slate-900 dark:text-white">${item.title}</h3>
+          </div>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${item.text}</p>
+        </div>
+      `).join('');
+
+      if (state.activeTab === 'innovations') {
+        innGrid.classList.remove('hidden');
+        delGrid.classList.add('hidden');
+        tabInn.className = 'px-4 py-2 rounded-lg text-sm font-semibold bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-sm transition-all';
+        tabDel.className = 'px-4 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all';
+      } else {
+        innGrid.classList.add('hidden');
+        delGrid.classList.remove('hidden');
+        tabDel.className = 'px-4 py-2 rounded-lg text-sm font-semibold bg-white dark:bg-slate-900 text-slate-900 dark:text-white shadow-sm transition-all';
+        tabInn.className = 'px-4 py-2 rounded-lg text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all';
+      }
+    }
+
+    function renderSkillFilters() {
+      const container = document.getElementById('skillFilterTabs');
+      const tabs = [{ id: 'all', label: 'All Domains (8)' }, ...PROFILE_DATA.skills.map(s => ({ id: s.id, label: s.domain }))];
+      container.innerHTML = tabs.map(t => {
+        const active = state.selectedSkillDomain === t.id;
+        return `<button type="button" data-skill-domain="${t.id}" class="skill-domain-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium border transition-colors ${
+          active
+            ? 'bg-brand-700 text-white border-brand-700 dark:bg-blue-600 dark:border-blue-600'
+            : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-brand-500'
+        }">${t.label}</button>`;
+      }).join('');
+    }
+
+    function renderSkills() {
+      const grid = document.getElementById('skillsGrid');
+      const empty = document.getElementById('skillsEmptyState');
+      const q = state.skillSearchQuery.trim().toLowerCase();
+
+      const filtered = PROFILE_DATA.skills
+        .filter(group => state.selectedSkillDomain === 'all' || group.id === state.selectedSkillDomain)
+        .map(group => {
+          const matchingItems = q
+            ? group.items.filter(item => item.toLowerCase().includes(q) || group.domain.toLowerCase().includes(q))
+            : group.items;
+          return { ...group, items: matchingItems };
+        })
+        .filter(group => group.items.length > 0);
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+
+      empty.classList.add('hidden');
+      grid.innerHTML = filtered.map(group => `
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="font-semibold text-base text-slate-900 dark:text-white">${group.domain}</h3>
+            <span class="text-xs font-medium px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400">${group.items.length}</span>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            ${group.items.map(item => {
+              const isMatch = q && item.toLowerCase().includes(q);
+              return `<span class="px-2.5 py-1 rounded-lg text-xs font-medium ${
+                isMatch
+                  ? 'bg-blue-100 text-brand-700 border border-blue-300 dark:bg-blue-900/60 dark:text-blue-200 dark:border-blue-700'
+                  : 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300'
+              }">${item}</span>`;
+            }).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderEmployment() {
+      const container = document.getElementById('experienceTimeline');
+      container.innerHTML = PROFILE_DATA.employment.map(emp => {
+        const isExpanded = state.expandedEmpId === emp.id;
+        return `
+          <div class="bg-white dark:bg-slate-900 rounded-2xl border ${isExpanded ? 'border-brand-500 dark:border-blue-500 shadow-md' : 'border-slate-200 dark:border-slate-800 shadow-sm'} transition-all">
+            <button type="button" data-emp-id="${emp.id}" class="emp-toggle-btn w-full text-left p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="space-y-1">
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="font-semibold text-base sm:text-lg text-slate-900 dark:text-white">${emp.role}</h3>
+                  ${emp.current ? '<span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">Current</span>' : ''}
+                </div>
+                <p class="text-sm font-medium text-brand-700 dark:text-blue-400">${emp.org}</p>
+              </div>
+              <div class="flex items-center gap-3 self-start sm:self-center">
+                <span class="text-xs sm:text-sm font-medium px-3 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${emp.tenure}</span>
+                <i data-lucide="${isExpanded ? 'chevron-up' : 'chevron-down'}" class="w-4 h-4 text-slate-400"></i>
+              </div>
+            </button>
+            ${isExpanded ? `
+              <div class="px-5 pb-5 pt-1 border-t border-slate-100 dark:border-slate-800 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                ${emp.focus}
+              </div>
+            ` : ''}
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderProjectFilters() {
+      const categories = ['All', 'BFSI & Banking', 'e-Governance', 'Insurance & Wealth', 'ERP & Systems'];
+      const container = document.getElementById('projectFilterPills');
+      container.innerHTML = categories.map(cat => {
+        const active = state.selectedProjectCategory === cat;
+        return `<button type="button" data-project-cat="${cat}" class="project-cat-btn px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium border transition-colors ${
+          active
+            ? 'bg-brand-700 text-white border-brand-700 dark:bg-blue-600 dark:border-blue-600'
+            : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-brand-500'
+        }">${cat}</button>`;
+      }).join('');
+    }
+
+    function renderProjects() {
+      const grid = document.getElementById('projectsGrid');
+      const items = state.selectedProjectCategory === 'All'
+        ? PROFILE_DATA.projects
+        : PROFILE_DATA.projects.filter(p => p.category === state.selectedProjectCategory);
+
+      grid.innerHTML = items.map(p => `
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm flex flex-col justify-between gap-4 hover:border-brand-500/50 transition-colors">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-1 rounded-md text-xs font-semibold bg-blue-50 text-brand-700 dark:bg-blue-950/70 dark:text-blue-300">${p.category}</span>
+              <span class="text-xs text-slate-500 dark:text-slate-400 truncate">${p.role}</span>
+            </div>
+            <h3 class="font-bold text-lg text-slate-900 dark:text-white leading-snug">${p.title}</h3>
+            <p class="text-xs font-medium text-slate-500 dark:text-slate-400">${p.org}</p>
+            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed line-clamp-3">${p.description}</p>
+            <div class="flex flex-wrap gap-1.5 pt-1">
+              ${p.env.slice(0, 4).map(tech => `<span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs">${tech}</span>`).join('')}
+              ${p.env.length > 4 ? `<span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-500 text-xs">+${p.env.length - 4} more</span>` : ''}
+            </div>
+          </div>
+          <button type="button" data-project-id="${p.id}" class="open-project-btn w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-brand-700 text-slate-800 hover:text-white dark:bg-slate-800 dark:hover:bg-blue-600 dark:text-slate-200 text-sm font-semibold transition-colors">
+            <span>View Details &amp; Stack</span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+          </button>
+        </div>
+      `).join('');
+    }
+
+    function openProjectModal(projectId) {
+      const project = PROFILE_DATA.projects.find(p => p.id === projectId);
+      if (!project) return;
+      document.getElementById('modalProjectOrg').textContent = project.org + ' · ' + project.role;
+      document.getElementById('modalProjectTitle').textContent = project.title;
+      document.getElementById('modalProjectMeta').textContent = project.meta;
+      document.getElementById('modalProjectDesc').textContent = project.description;
+      document.getElementById('modalProjectEnv').innerHTML = project.env.map(t =>
+        `<span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-xs font-medium">${t}</span>`
+      ).join('');
+      document.getElementById('modalProjectBullets').innerHTML = project.bullets.map(b => `<li>${b}</li>`).join('');
+      document.getElementById('projectModal').classList.remove('hidden');
+    }
+
+    function renderCredentials() {
+      document.getElementById('educationList').innerHTML = PROFILE_DATA.education.map(ed => `
+        <div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60">
+          <div class="flex items-start justify-between gap-2">
+            <h4 class="font-semibold text-sm sm:text-base text-slate-900 dark:text-white">${ed.degree}</h4>
+            <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-blue-100 text-brand-700 dark:bg-blue-950 dark:text-blue-300 shrink-0">${ed.year}</span>
+          </div>
+          <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">${ed.institution}</p>
+          <p class="text-xs font-medium text-emerald-700 dark:text-emerald-400 mt-1.5">${ed.grade}</p>
+        </div>
+      `).join('');
+
+      document.getElementById('certificationsList').innerHTML = PROFILE_DATA.certifications.map(cert => `
+        <div class="flex items-center gap-3 p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60">
+          <i data-lucide="award" class="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0"></i>
+          <span class="text-sm font-medium text-slate-800 dark:text-slate-200">${cert}</span>
+        </div>
+      `).join('');
+    }
+
+    function bindEvents() {
+      document.getElementById('themeToggleBtn').addEventListener('click', toggleTheme);
+
+      document.getElementById('mobileMenuBtn').addEventListener('click', () => {
+        document.getElementById('mobileMenu').classList.toggle('hidden');
+      });
+
+      document.querySelectorAll('.mobile-nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+          document.getElementById('mobileMenu').classList.add('hidden');
+        });
+      });
+
+      document.getElementById('copyEmailBtn').addEventListener('click', () => copyText('geetachoudhari@gmail.com', 'Email'));
+      document.getElementById('copyPhoneBtn').addEventListener('click', () => copyText('+91 9867897054', 'Phone'));
+      document.getElementById('footerCopyEmail').addEventListener('click', () => copyText('geetachoudhari@gmail.com', 'Email'));
+      document.getElementById('footerCopyPhone').addEventListener('click', () => copyText('+91 9867897054', 'Phone'));
+      document.getElementById('modalCopyEmailBtn').addEventListener('click', () => copyText('geetachoudhari@gmail.com', 'Email'));
+      document.getElementById('modalCopyPhoneBtn').addEventListener('click', () => copyText('+91 9867897054', 'Phone'));
+
+      document.getElementById('printProfileBtn').addEventListener('click', () => window.print());
+
+      document.getElementById('tabInnovationsBtn').addEventListener('click', () => {
+        state.activeTab = 'innovations';
+        renderInnovationsAndDeliverables();
+        if (window.lucide) window.lucide.createIcons();
+      });
+
+      document.getElementById('tabDeliverablesBtn').addEventListener('click', () => {
+        state.activeTab = 'deliverables';
+        renderInnovationsAndDeliverables();
+        if (window.lucide) window.lucide.createIcons();
+      });
+
+      document.getElementById('skillFilterTabs').addEventListener('click', (e) => {
+        const btn = e.target.closest('.skill-domain-btn');
+        if (!btn) return;
+        state.selectedSkillDomain = btn.getAttribute('data-skill-domain');
+        renderSkillFilters();
+        renderSkills();
+      });
+
+      const skillInput = document.getElementById('skillSearchInput');
+      const clearSkillBtn = document.getElementById('clearSkillSearchBtn');
+      skillInput.addEventListener('input', (e) => {
+        state.skillSearchQuery = e.target.value;
+        clearSkillBtn.classList.toggle('hidden', state.skillSearchQuery.length === 0);
+        renderSkills();
+      });
+
+      clearSkillBtn.addEventListener('click', () => {
+        state.skillSearchQuery = '';
+        skillInput.value = '';
+        clearSkillBtn.classList.add('hidden');
+        renderSkills();
+      });
+
+      document.getElementById('experienceTimeline').addEventListener('click', (e) => {
+        const btn = e.target.closest('.emp-toggle-btn');
+        if (!btn) return;
+        const id = btn.getAttribute('data-emp-id');
+        state.expandedEmpId = state.expandedEmpId === id ? null : id;
+        renderEmployment();
+        if (window.lucide) window.lucide.createIcons();
+      });
+
+      document.getElementById('projectFilterPills').addEventListener('click', (e) => {
+        const btn = e.target.closest('.project-cat-btn');
+        if (!btn) return;
+        state.selectedProjectCategory = btn.getAttribute('data-project-cat');
+        renderProjectFilters();
+        renderProjects();
+        if (window.lucide) window.lucide.createIcons();
+      });
+
+      document.getElementById('projectsGrid').addEventListener('click', (e) => {
+        const btn = e.target.closest('.open-project-btn');
+        if (!btn) return;
+        openProjectModal(btn.getAttribute('data-project-id'));
+      });
+
+      document.getElementById('closeProjectModalBtn').addEventListener('click', () => {
+        document.getElementById('projectModal').classList.add('hidden');
+      });
+
+      document.getElementById('projectModal').addEventListener('click', (e) => {
+        if (e.target.id === 'projectModal') {
+          document.getElementById('projectModal').classList.add('hidden');
+        }
+      });
+
+      const openContact = () => {
+        document.getElementById('mobileMenu').classList.add('hidden');
+        document.getElementById('contactModal').classList.remove('hidden');
+      };
+      document.getElementById('openContactModalNav').addEventListener('click', openContact);
+      document.getElementById('openContactModalMobile').addEventListener('click', openContact);
+
+      document.getElementById('closeContactModalBtn').addEventListener('click', () => {
+        document.getElementById('contactModal').classList.add('hidden');
+      });
+
+      document.getElementById('contactModal').addEventListener('click', (e) => {
+        if (e.target.id === 'contactModal') {
+          document.getElementById('contactModal').classList.add('hidden');
+        }
+      });
+
+      document.getElementById('inquiryForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('senderName').value.trim();
+        const email = document.getElementById('senderEmail').value.trim();
+        const msg = document.getElementById('inquiryMessage').value.trim();
+        if (!name || !email || !msg) return;
+
+        const subject = encodeURIComponent('Profile Inquiry from ' + name);
+        const body = encodeURIComponent('From: ' + name + ' (' + email + ')\n\n' + msg);
+        window.location.href = 'mailto:geetachoudhari@gmail.com?subject=' + subject + '&body=' + body;
+
+        document.getElementById('inquiryForm').reset();
+        document.getElementById('contactModal').classList.add('hidden');
+        showToast('Opening email client for ' + name);
+      });
+    }
+
+    initTheme();
+    renderFunctionalExpertise();
+    renderInnovationsAndDeliverables();
+    renderSkillFilters();
+    renderSkills();
+    renderEmployment();
+    renderProjectFilters();
+    renderProjects();
+    renderCredentials();
+    bindEvents();
+    if (window.lucide) window.lucide.createIcons();
+  </script>
+</body>
+</html>
